@@ -120,7 +120,7 @@ class VoiceInput(context: Context) {
 
     private companion object {
         // Change to your preferred BCP-47 tag, e.g. "en-US", "hi-IN" for Hindi.
-        const val LANGUAGE = "en-IN"
+        const val LANGUAGE = "en-US"
     }
 
     private fun describeError(code: Int): String = when (code) {
